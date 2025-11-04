@@ -1,0 +1,7 @@
+streamlit>=1.20
+requests
+python-whois
+dnspython
+pandas
+networkx
+matplotlib
